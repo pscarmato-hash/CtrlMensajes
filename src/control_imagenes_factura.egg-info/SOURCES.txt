@@ -1,0 +1,12 @@
+pyproject.toml
+src/compara_base_cerrada.py
+src/control_default.py
+src/genera_final.py
+src/leer_archivos.py
+src/leer_indice.py
+src/main.py
+src/control_imagenes_factura.egg-info/PKG-INFO
+src/control_imagenes_factura.egg-info/SOURCES.txt
+src/control_imagenes_factura.egg-info/dependency_links.txt
+src/control_imagenes_factura.egg-info/requires.txt
+src/control_imagenes_factura.egg-info/top_level.txt

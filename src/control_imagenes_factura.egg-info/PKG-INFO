@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: control-imagenes-factura
+Version: 0.1.0
+Summary: Control de los insertos de imagenes y mensajes en el INV
+Author-email: Patricio Scarmato <pgscarmato@personal.com.ar>
+Project-URL: Homepage, https://github.com/pscarmato-hash/control-imagenes-factura.git
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: os
+Requires-Dist: pathlib
+Requires-Dist: collections

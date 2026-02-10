@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "control-imagenes-factura"
+version = "0.1.0"
+authors = [
+  { name="Patricio Scarmato", email="pgscarmato@personal.com.ar" },
+]
+description = "Control de los insertos de imagenes y mensajes en el INV"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["os","pathlib", "collections"]
+
+[project.urls]
+"Homepage" = "https://github.com/pscarmato-hash/control-imagenes-factura.git"

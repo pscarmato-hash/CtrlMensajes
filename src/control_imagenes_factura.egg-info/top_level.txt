@@ -1,0 +1,6 @@
+compara_base_cerrada
+control_default
+genera_final
+leer_archivos
+leer_indice
+main
